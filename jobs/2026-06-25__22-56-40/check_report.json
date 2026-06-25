@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "checks": {},
+      "cost_usd": null,
+      "task_name": "",
+      "error": "Check trial failed with FileNotFoundError: [WinError 206] The filename or extension is too long\nTrial artifacts: jobs\\2026-06-25__22-56-40\\check-log-report__6FLthVi"
+    }
+  ]
+}
